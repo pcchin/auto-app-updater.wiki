@@ -2,7 +2,7 @@
  * Request format used by Volley to download a binary file.
 
 ### public FileDownloadRequest(String mUrl, Response.Listener<byte[]> listener, Response.ErrorListener errorListener, Map<String, String> params)
- * Default constructor.
+ * Returns the headers for the request.
  * **Parameters:**
    * `mUrl` — The URL that will be used to download the file.
    * `listener` — The listener that will be called when the file finishes downloading.
@@ -14,6 +14,7 @@
  * Returns the headers for the request.
 
 ### @Override protected void deliverResponse(byte[] response)
+ * Delivers the response.
  * **Parameters:** `response` — The listener which handles the completed request. * <p>
 
 ### @Override protected Response<byte[]> parseNetworkResponse(@NonNull NetworkResponse response)
