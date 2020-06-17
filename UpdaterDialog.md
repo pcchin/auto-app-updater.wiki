@@ -1,6 +1,18 @@
 ## `public class UpdaterDialog extends DialogFragment`
 The dialog that will be shown when a newer version of the app is found, prompting the user to update the app.
 
+## Example usage
+```Java
+UpdaterDialog dialog = new UpdaterDialog(MainActivity.this, getPackageName() + ".ContentProvider");
+dialog.setCurrentVersion("1.0.0");
+dialog.setNewVersion("1.1.1");
+dialog.setTitle("Update Available");
+dialog.setUpdateMessage("Would you like to update your app now?");
+dialog.setShowLearnMore(true);
+dialog.setShowReleaseInfo(false);
+dialog.show(getSupportFragmentManager(), "TAG");
+```
+
 ## Inner Classes
 
 ### `public static class Template`
