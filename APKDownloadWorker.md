@@ -1,6 +1,10 @@
 ## `public class APKDownloadWorker extends Worker`
 The foreground worker that downloads and installs the updated APK.
 
+### Example Usage
+This class should not be used on its own, but instead through [APKDownloader](https://github.com/pcchin/auto-app-updater/wiki/APKDownloader).
+
+### Input Data
 Input data to this Worker should be inserted through setInputData(Data data). The data that should be present includes: 
 * CONTENT_PROVIDER (String): The content provider from the app that is used to open the APK file. 
 * DOWNLOAD_URL (String): The URL of the APK that will be downloaded. 
