@@ -1,4 +1,4 @@
-### public class FileDownloadRequest extends Request<byte[]>
+## public class FileDownloadRequest extends Request<byte[]>
  * Request format used by Volley to download a binary file.
 
 ### public FileDownloadRequest(String mUrl, Response.Listener<byte[]> listener, Response.ErrorListener errorListener, Map<String, String> params)
