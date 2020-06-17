@@ -1,6 +1,17 @@
 ## `public class FileDownloadRequest extends Request<byte[]>`
 Request format used by Volley to download a binary file.
 
+## Usage examples
+```Java
+RequestQueue queue = Volley.newRequestQueue(context);
+FileDownloadRequest request = new FileDownloadRequest("", (Response.Listener<byte[]>) response -> {
+        // Handle response here
+    }, error -> {
+        // Handle error here  
+    }, new HashMap<>());
+queue.add(request);
+```
+
 ### `public FileDownloadRequest(String mUrl, Response.Listener<byte[]> listener, Response.ErrorListener errorListener, Map<String, String> params)`
 Returns the headers for the request.
  * **Parameters:**
