@@ -10,8 +10,7 @@ Returns the headers for the request.
    * `params` — The headers that will be sent together with the request. * <p>
 
 ### @Override protected Map<String, String> getParams()
-Delivers the response.
- * Returns the headers for the request.
+Returns the headers for the request.
 
 ### @Override protected void deliverResponse(byte[] response)
 Delivers the response.
