@@ -1,4 +1,4 @@
-## public class APKDownloadWorker extends Worker
+## `public class APKDownloadWorker extends Worker`
 The foreground worker that downloads and installs the updated APK.
 
 Input data to this Worker should be inserted through setInputData(Data data). The data that should be present includes: 
@@ -13,22 +13,22 @@ Input data to this Worker should be inserted through setInputData(Data data). Th
 * NOTIF_CHANNEL (String): The channel that is used to display the notification. 
 * NOTIF_MSG (String): The message of the notification that will be shown.
 
-### public APKDownloadWorker(@NonNull Context context, @NonNull WorkerParameters workerParams)
+### `public APKDownloadWorker(@NonNull Context context, @NonNull WorkerParameters workerParams)`
 Creates the download worker instance.
 
-### @NonNull @Override public Result doWork()
+### `@NonNull @Override public Result doWork()`
 Checks that all the required input data is present before running the request.
 
-### private void populateValues()
+### `private void populateValues()`
 Populate the required values passed from the APK Downloader.
 
-### private void showNotif()
+### `private void showNotif()`
 Show the notification that will be displayed on top of the screen. The channel ID is also created if it is not present.
 
-### private boolean inputDataIsNull()
+### `private boolean inputDataIsNull()`
 Checks if whether any of the required input data is not present or incorrect.
 
-### @NonNull private Result runDownloader()
+### `@NonNull private Result runDownloader()`
 Runs the downloader and installer for the APK.
 
 Returns 
@@ -36,20 +36,20 @@ Returns
 * Result.retry() if the download fails due to a network error (ExecutionException), and
 * Result.failure() for all other errors.
 
-### private void createApk(byte[] response) throws IOException
+### `private void createApk(byte[] response) throws IOException`
 Creates and install the APK for the app.
  * **Parameters:** `response` — The binary representation of the APK.
 
-### private void writeApk(byte[] response, @NonNull File outputFile) throws IOException
+### `private void writeApk(byte[] response, @NonNull File outputFile) throws IOException`
 Writes the downloaded APK into the file.
  * **Parameters:**
    * `response` — The binary representation of the APK.
    * `outputFile` — The output file for the APK.
 
-### private void installApp(File outputFile)
+### `private void installApp(File outputFile)`
 Installs the new app from the given file path. The URIs are different due to https://stackoverflow.com/a/51119606
  * **Parameters:** `outputFile` — The APK file that was just downloaded.
 
-### private void showToast(final String msg)
+### `private void showToast(final String msg)`
 Shows a short toast with the given message.
  * **Parameters:** `msg` — The message that will be displayed in the toast.
