@@ -1,5 +1,6 @@
 <details>
 <summary>General</summary>
+
 * [Home](https://github.com/pcchin/auto-app-updater/wiki)
 * [Setting Up](https://github.com/pcchin/auto-app-updater/wiki/Setting-Up)
 * [Lifecycle](https://github.com/pcchin/auto-app-updater/wiki/Lifecycle)
@@ -8,6 +9,7 @@
 
 <details>
 <summary>Docs</summary>
+
 * [AutoAppUpdater](https://github.com/pcchin/auto-app-updater/wiki/AutoAppUpdater)
 * [UpdaterDialog](https://github.com/pcchin/auto-app-updater/wiki/UpdaterDialog)
 * [APKDownloader](https://github.com/pcchin/auto-app-updater/wiki/APKDownloader)
@@ -18,6 +20,7 @@
 
 <details>
 <summary>Endpoints</summary>
+
 * [Endpoint](https://github.com/pcchin/auto-app-updater/wiki/Endpoint)
 * [JSONObjectEndpoint](https://github.com/pcchin/auto-app-updater/wiki/JSONObjectEndpoint)
 * [JSONArrayEndpoint](https://github.com/pcchin/auto-app-updater/wiki/JSONArrayEndpoint)
