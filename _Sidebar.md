@@ -15,3 +15,9 @@
 * [UpdaterFunctions](https://github.com/pcchin/auto-app-updater/wiki/UpdaterFunctions)
 
 ### Endpoints:
+* [Endpoint](https://github.com/pcchin/auto-app-updater/wiki/Endpoint)
+* [JSONObjectEndpoint](https://github.com/pcchin/auto-app-updater/wiki/JSONObjectEndpoint)
+* [JSONArrayEndpoint](https://github.com/pcchin/auto-app-updater/wiki/JSONArrayEndpoint)
+* [GitHubEndpoint](https://github.com/pcchin/auto-app-updater/wiki/GitHubEndpoint)
+* [GitLabEndpoint](https://github.com/pcchin/auto-app-updater/wiki/GitLabEndpoint)
+* [GiteaEndpoint](https://github.com/pcchin/auto-app-updater/wiki/GiteaEndpoint)
