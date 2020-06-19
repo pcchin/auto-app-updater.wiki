@@ -50,8 +50,9 @@ APKDownloader downloader = new APKDownloader(context, "com.pcchin.sampleapp.Cont
 };
 downloader.setDownloadUrl('https://example.com/example.apk'); // If you use this with AutoAppUpdater, this will be overridden
 downloader.start(); // If you want to run it directly
+// If you want to run it through the AutoAppUpdater
 AutoAppUpdater updater =  new AutoAppUpdater.Builder(context, fragmentManager, "com.pcchin.sampleapp.ContentProvider")
-    .setDownloader(downloader) // If you want to run it through the AutoAppUpdater
+    .setDownloader(downloader)
     .build();
 ```
 
@@ -117,3 +118,7 @@ Sets the headers used in the download request.
 ### `public void setMaxRetryCount(int maxRetryCount)`
 Sets the maximum amount of times the downloader will retry before failing.
  * **Parameters:** `maxRetryCount` — The maximum retry attempts that will be tried by the downloader.
+
+### `public void setDownloadPath(String downloadPath)`
+Sets the download path for the APK.
+ * **Parameters:** `downloadPath` — The download path of the APK.
