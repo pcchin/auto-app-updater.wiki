@@ -2,6 +2,36 @@
 The endpoint which returns a JSON array.
 It is assumed that each object in the array would contain the same attributes. Only the first object of the array would be taken into account. If an empty array is returned, onFailure would be called.
 
+## Usage
+**Response from the server**
+```JSON
+[ 
+  {
+    "id": 1,
+    "name": "Sample App",
+    "version": "0.8.8",
+    "download-url": "https://example.com/example-0.8.8.apk"
+  },
+  {
+    "id": 2,
+    "name": "Sample App",
+    "version": "0.8.7-alpha.4",
+    "download-url": "https://example.com/example-0.8.7-aplha.4.apk"
+  },
+]
+
+```
+
+**Within the application**
+```Java
+JSONArrayEndpoint jsonEndpoint = new JSONArrayEndpoint("https://example.com", "version", "download-url");
+
+AutoAppUpdater.Builder builder = new AutoAppUpdater.Builder(context, fragmentManager, "com.pcchin.sampleapp.ContentProvider");
+builder.setCurrentVersion("0.6.0");
+builder.addEndpoint(jsonEndpoint);
+AutoAppUpdater updater = builder.build();
+```
+
 ## Constructors
 
 ### `public JSONArrayEndpoint(String requestUrl, String versionAttribute, String downloadUrlAttribute)`
