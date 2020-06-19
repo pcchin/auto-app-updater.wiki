@@ -1,7 +1,7 @@
 ## `public class APKDownloader`
 The wrapper class that pass along the required arguments to the APKDownloadWorker.
 
-### Example Usage
+## Example Usage
 **AndroidManifest.xml**
 ```XML
 <application>
@@ -55,6 +55,8 @@ AutoAppUpdater updater =  new AutoAppUpdater.Builder(context, fragmentManager, "
     .build();
 ```
 
+## Constructors
+
 ### `public APKDownloader(Context context, String contentProvider)`
 Creates a request to download the request path.
 The default download path is set to be UpdaterFunctions.getInternalDownloadDir + "/.download.apk". It is assumed that no special headers is required to get the file.
@@ -63,11 +65,7 @@ The default download path is set to be UpdaterFunctions.getInternalDownloadDir +
    * `context` — The context needed to start the installer.
    * `contentProvider` — The content provider needed to open the APK file.
 
-### `public void start()`
-Starts the APKDownloadWorker that is used to download and install the APK.
-
-### `@NonNull private Data getInputData()`
-Gets the input data that will be passed on to the download worker.
+## Functions to be Overridden
 
 ### `public void onSuccess()`
 Function that is called if the worker is able to run successfully.
@@ -78,6 +76,14 @@ Function that is called if the worker is unable to run successfully.
 Override this function if you wish to handle it manually.
 
  * **Parameters:** `e` — The exception that causes the failure to occur.
+
+## Custom functions
+
+### `public void start()`
+Starts the APKDownloadWorker that is used to download and install the APK.
+
+### `@NonNull private Data getInputData()`
+Gets the input data that will be passed on to the download worker.
 
 ### `public void setNotifTitle(String notifTitle)`
 Sets the title of the notification that will be displayed when the worker is running, defaults to the app name.
