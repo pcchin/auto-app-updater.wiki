@@ -1,6 +1,60 @@
 ## `public class APKDownloader`
 The wrapper class that pass along the required arguments to the APKDownloadWorker.
 
+### Example Usage
+**AndroidManifest.xml**
+```XML
+<application>
+    <provider
+        android:name="androidx.core.content.FileProvider"
+        android:authorities="com.pcchin.sampleapp.ContentProvider"
+        android:exported="false"
+        android:grantUriPermissions="true">
+        <meta-data
+            android:name="android.support.FILE_PROVIDER_PATHS"
+            android:resource="@xml/provider_paths"/>
+    </provider>
+</application>
+```
+
+**app/res/xml/provider_paths.xml**
+```XML
+<!-- Insert your required paths here based on the path that the APK will be downloaded to,
+     but by default the files-path option should be sufficient if the output file path is not set. -->
+<paths>
+    <files-path name="internal-files" path="."/>
+    <cache-path name="cache-files" path="./cache" />
+    <external-path name="external-files" path="/" />
+    <external-cache-path name="external-cache" path="." />
+    <external-media-path name="external-media" path="." />
+</paths>
+```
+
+**YourClass.java**
+```Java
+// The content provider is set in AndroidManifest.xml
+APKDownloader downloader = new APKDownloader(context, "com.pcchin.sampleapp.ContentProvider") {
+    @Override
+    public void onSuccess() {
+        // Optional override, the APK will still be installed automatically no matter whether this function is called
+        new Handler(Looper.getMainLooper()).post(
+            () -> Toast.makeTest(context, "It works!", Toast.LENGTH_SHORT).show());
+    }
+
+    @Override
+    public void onFailure(Exception e) {
+        // Optional override, the downloader will print a log statement by default if this function is not called
+        new Handler(Looper.getMainLooper()).post(
+            () -> Toast.makeTest(context, "An error has occured.", Toast.LENGTH_SHORT).show());
+    }
+};
+downloader.setDownloadUrl('https://example.com/example.apk'); // If you use this with AutoAppUpdater, this will be overridden
+downloader.start(); // If you want to run it directly
+AutoAppUpdater updater =  new AutoAppUpdater.Builder(context, fragmentManager, "com.pcchin.sampleapp.ContentProvider")
+    .setDownloader(downloader) // If you want to run it through the AutoAppUpdater
+    .build();
+```
+
 ### `public APKDownloader(Context context, String contentProvider)`
 Creates a request to download the request path.
 The default download path is set to be UpdaterFunctions.getInternalDownloadDir + "/.download.apk". It is assumed that no special headers is required to get the file.
