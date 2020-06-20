@@ -1,6 +1,6 @@
 ## `public static class Builder`
 The builder class for creating the AutoAppUpdater.
-The order of method calls should be setUpdateType -> setCurrentVersion -> setUpdateDialog (Optional) -> setDownloader (Optional) -> addEndpoint / addEndpoints. The full lifecycle can be found [here](/pcchin/auto-app-updater/wiki/Lifecycle).
+The order of method calls should be setUpdateType -> setCurrentVersion -> setUpdateDialog (Optional) -> setDownloader (Optional) -> addEndpoint / addEndpoints. The full lifecycle can be found [here](/pcchin/auto-app-updater/wiki/Setting-Up).
 
 ## Usage
 The usage for this class can be found at its parent class, [AutoAppUpdater](/pcchin/auto-app-updater/wiki/AutoAppUpdater).
