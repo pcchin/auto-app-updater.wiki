@@ -1,6 +1,23 @@
 ## `public class AutoAppUpdater`
 An updater that checks for updates to the app.
 
+## Usage
+```Java
+AutoAppUpdater updater = new AutoAppUpdater.Builder(context, fragmentManager, "com.pcchin.sampleapp.ContentProvider")
+                             .setUpdateType(AutoAppUpdater.UpdateType.INCREMENTAL)
+                             .setCurrentVersion(4)
+                             .setErrorListener(new ErrorListener() {
+                                 @Override
+                                 public void onFailure(Exception e) {
+                                     Log.d("Sample App", String.format("App updater failed with error %s", e.getMessage()));
+                                 }
+                             })
+                             .setUpdateInterval(1 * 60 * 60) // 1 hour
+                             .addEndpoints(endpoint1, endpoint2, endpoint3) // Add your endpoints here
+                             .build();
+updater.run();
+```
+
 ## Enums
 
 ### `public enum UpdateType`
