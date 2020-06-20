@@ -13,6 +13,7 @@
 
 * [AutoAppUpdater](/pcchin/auto-app-updater/wiki/AutoAppUpdater)
   * [Builder](/pcchin/auto-app-updater/wiki/AutoAppUpdater.Builder)
+  * [ErrorListener](/pcchin/auto-app-updater/wiki/AutoAppUpdater.ErrorListener)
 * [UpdaterDialog](/pcchin/auto-app-updater/wiki/UpdaterDialog)
 * [APKDownloader](/pcchin/auto-app-updater/wiki/APKDownloader)
 * [APKDownloadWorker](/pcchin/auto-app-updater/wiki/APKDownloadWorker)
