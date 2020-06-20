@@ -7,6 +7,7 @@ Welcome to the auto-app-updater wiki!
 
 ### Docs:
 * [AutoAppUpdater](/pcchin/auto-app-updater/wiki/AutoAppUpdater)
+  * [Builder](/pcchin/auto-app-updater/wiki/AutoAppUpdater.Builder)
 * [UpdaterDialog](/pcchin/auto-app-updater/wiki/UpdaterDialog)
 * [APKDownloader](/pcchin/auto-app-updater/wiki/APKDownloader)
 * [APKDownloadWorker](/pcchin/auto-app-updater/wiki/APKDownloadWorker)
