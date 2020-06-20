@@ -14,22 +14,26 @@ The type of update checks that will be performed.
 
 **`DECIMAL_INCREMENTAL`**: The version provided will be a decimal number, and if the number is larger than the current one, the app would need to be updated.
 
-# Update from here
+## Inner Classes
+
+### `public static class Builder`
+The full documentation of the Builder class can be found [here](/pcchin/auto-app-updater/wiki/AutoAppUpdater.Builder).
 
 ### `public abstract static class ErrorListener`
+The full documentation of the ErrorListener class can be found [here](/pcchin/auto-app-updater/wiki/AutoAppUpdater.ErrorListener).
 
-### `public abstract void onFailure(Exception e)`
-
- * **Parameters:** `e` — The exception that is thrown by the endpoint. * <p>
+## Constructors
 
 ### `private AutoAppUpdater(Context context)`
-
- * **Parameters:** `context` — The context used by the app. * <p>
+The constructor for the class, only used by the builder.
+ * **Parameters:** `context` — The context used by the app.
 
 ### `private void deletePreviousAPKs()`
+Delete the previous APKs that are downloaded from the app.
 
 ### `public void run()`
+Starts the update checking process.
 
 ### `@RestrictTo(RestrictTo.Scope.LIBRARY) public void onFailure(final Exception e)`
-
-Use an AutoAppUpdater.ErrorListener to handle the error. *
+Function that is called when all of the endpoints fail.
+Use an AutoAppUpdater.ErrorListener to handle the error.
