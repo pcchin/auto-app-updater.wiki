@@ -4,7 +4,6 @@
 <summary>General</summary>
 
 * [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
-* [Lifecycle](/pcchin/auto-app-updater/wiki/Lifecycle)
 * [Custom Endpoints](/pcchin/auto-app-updater/wiki/Custom-Endpoints)
 </details>
 
