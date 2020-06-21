@@ -3,7 +3,16 @@ The endpoint used to get the updater service.
 Extend this class to build your own endpoints.
 
 ## Usage
-To create your own custom endpoints, refer to the [Custom Endpoints](/pcchin/auto-app-updater/wiki/Custom-Endpoints) page for more information.
+To create your own custom endpoints, you would need to meet the following requirements in your custom class:
+
+1. When creating the constructor for your endpoint, you would need to call `super()` to set up the initial variables for the endpoint.
+
+2. You would need to override `public Request<?> getRequest()` in your code, which should return a custom Volley request which would send the request. 
+   - In the `Response.Listener` and the `Response.ErrorListener`, if the request succeeds, just call `onSuccess` with the corresponding new version, download URL for the APK. The learn more URL can be passed on to the `onSuccess` function if needed. 
+   - The new version type that is called in `onSuccess` should match the update type set in AutoAppUpdater, which can be found in `super.updateType`. Alternatively, you can allow your request to handle all the possible update types. 
+   - If the request fails, just call `onFailure` with the corresponding error. If there is no existing Exception object that can be passed on, just create a new `IllegalStateException` with the required error message.
+
+Some usage of endpoints can be found in the [Endpoint](/pcchin/auto-app-updater/tree/master/auto-app-updater/src/main/java/com/pcchin/auto_app_updater/endpoint) directory.
 
 ## Constructors
 
