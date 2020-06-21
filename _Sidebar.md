@@ -1,5 +1,6 @@
 ### [Home](/pcchin/auto-app-updater/wiki)
-### [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
+
+[Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
 
 <details>
 <summary>Docs</summary>
