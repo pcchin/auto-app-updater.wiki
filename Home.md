@@ -2,7 +2,6 @@ Welcome to the auto-app-updater wiki!
 
 ### General:
 * [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
-* [Custom Endpoints](/pcchin/auto-app-updater/wiki/Custom-Endpoints)
 
 ### Docs:
 * [AutoAppUpdater](/pcchin/auto-app-updater/wiki/AutoAppUpdater)
