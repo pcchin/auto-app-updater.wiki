@@ -1,11 +1,5 @@
 ### [Home](/pcchin/auto-app-updater/wiki)
-
-<details>
-<summary>General</summary>
-
-* [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
-* [Custom Endpoints](/pcchin/auto-app-updater/wiki/Custom-Endpoints)
-</details>
+### [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
 
 <details>
 <summary>Docs</summary>
