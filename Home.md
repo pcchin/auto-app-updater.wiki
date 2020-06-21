@@ -1,7 +1,6 @@
 Welcome to the auto-app-updater wiki!
 
-### General:
-* [Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
+[Setting Up](/pcchin/auto-app-updater/wiki/Setting-Up)
 
 ### Docs:
 * [AutoAppUpdater](/pcchin/auto-app-updater/wiki/AutoAppUpdater)
